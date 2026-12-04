@@ -1,15 +1,15 @@
 import { useState } from 'react';
-import { CatalogView } from './components/CatalogView';
-import { EquipmentView } from './components/EquipmentView';
-import { ExamView } from './components/ExamView';
-import { ExperimentWorkspace } from './components/ExperimentWorkspace';
-import { LanguageToggle } from './components/LanguageToggle';
-import { AppRoute, Navbar } from './components/Navbar';
-import { NotebookView } from './components/NotebookView';
-import { useLabNotebook } from './hooks/useLabNotebook';
-import { useLanguage } from './hooks/useLanguage';
-import { UI_TEXT } from './i18n/translations';
-import { Discipline, ExperimentId } from './types/lab';
+import { CatalogView } from './CatalogView';
+import { EquipmentView } from './EquipmentView';
+import { ExamView } from './ExamView';
+import { ExperimentWorkspace } from './ExperimentWorkspace';
+import { LanguageToggle } from './LanguageToggle';
+import { AppRoute, Navbar } from './Navbar';
+import { NotebookView } from './NotebookView';
+import { useLabNotebook } from './useLabNotebook';
+import { useLanguage } from './useLanguage';
+import { UI_TEXT } from './translations';
+import { Discipline, ExperimentId } from './lab';
 
 export default function App() {
   const [route, setRoute] = useState<AppRoute>({ view: 'catalog', filter: 'all' });
@@ -115,16 +115,10 @@ export default function App() {
             onUpdateNote={(rowId, note) =>
               updateTrialNote(route.experimentId as ExperimentId, rowId, note)
             }
-            onDeleteRow={(rowId) =>
-              deleteTrial(route.experimentId as ExperimentId, rowId)
-            }
+            onDeleteRow={(rowId) => deleteTrial(route.experimentId as ExperimentId, rowId)}
             onClearRows={() => clearTrials(route.experimentId as ExperimentId)}
-            onExportCSV={() =>
-              exportExperimentCSV(route.experimentId as ExperimentId, lang)
-            }
-            onToggleStep={(idx) =>
-              toggleStep(route.experimentId as ExperimentId, idx)
-            }
+            onExportCSV={() => exportExperimentCSV(route.experimentId as ExperimentId, lang)}
+            onToggleStep={(idx) => toggleStep(route.experimentId as ExperimentId, idx)}
             onUpdateReflection={(field, text) =>
               updateReflection(route.experimentId as ExperimentId, field, text)
             }
