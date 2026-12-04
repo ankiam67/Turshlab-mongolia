@@ -1,10 +1,10 @@
-import { EquipmentItem } from '../types/lab';
+import { EquipmentItem } from './lab';
 
 export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'beaker',
     category: 'glassware',
-    imagePath: '/equipment/beaker.jpg',
+    imagePath: './beaker.jpg',
     en: {
       name: 'Beaker',
       shortRole: 'Mixing & Heating Vessel',
@@ -25,7 +25,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'erlenmeyer-flask',
     category: 'glassware',
-    imagePath: '/equipment/erlenmeyer-flask.jpg',
+    imagePath: './erlenmeyer-flask.jpg',
     en: {
       name: 'Erlenmeyer (Conical) Flask',
       shortRole: 'Titration & Swirling Flask',
@@ -46,7 +46,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'graduated-cylinder',
     category: 'measuring',
-    imagePath: '/equipment/graduated-cylinder.jpg',
+    imagePath: './graduated-cylinder.jpg',
     en: {
       name: 'Graduated Cylinder',
       shortRole: 'Volumetric Liquid Measurement',
@@ -67,7 +67,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'burette',
     category: 'measuring',
-    imagePath: '/equipment/burette.jpg',
+    imagePath: './burette.jpg',
     en: {
       name: 'Burette',
       shortRole: 'Precision Dropwise Dispensing',
@@ -88,7 +88,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'volumetric-flask',
     category: 'measuring',
-    imagePath: '/equipment/volumetric-flask.jpg',
+    imagePath: './volumetric-flask.jpg',
     en: {
       name: 'Volumetric Flask',
       shortRole: 'Standard Solution Preparation',
@@ -109,7 +109,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'test-tubes',
     category: 'glassware',
-    imagePath: '/equipment/test-tubes.jpg',
+    imagePath: './test-tubes.jpg',
     en: {
       name: 'Test Tubes & Rack',
       shortRole: 'Small-Scale Reactions',
@@ -130,7 +130,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'pipette',
     category: 'measuring',
-    imagePath: '/equipment/pipette.jpg',
+    imagePath: './pipette.jpg',
     en: {
       name: 'Glass Pipette & Dropper',
       shortRole: 'Small-Volume Liquid Transfer',
@@ -151,7 +151,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'funnel',
     category: 'glassware',
-    imagePath: '/equipment/funnel.jpg',
+    imagePath: './funnel.jpg',
     en: {
       name: 'Filter Funnel',
       shortRole: 'Filtration & Safe Pouring',
@@ -172,7 +172,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'wash-bottle',
     category: 'glassware',
-    imagePath: '/equipment/wash-bottle.jpg',
+    imagePath: './wash-bottle.jpg',
     en: {
       name: 'Wash Bottle',
       shortRole: 'Rinsing & Distilled Water Dispensing',
@@ -193,7 +193,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'bunsen-burner',
     category: 'heating',
-    imagePath: '/equipment/bunsen-burner.jpg',
+    imagePath: './bunsen-burner.jpg',
     en: {
       name: 'Bunsen Burner',
       shortRole: 'Controllable Gas Heat Source',
@@ -214,7 +214,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'crucible',
     category: 'heating',
-    imagePath: '/equipment/crucible.jpg',
+    imagePath: './crucible.jpg',
     en: {
       name: 'Porcelain Crucible',
       shortRole: 'High-Temperature Ignition',
@@ -235,7 +235,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'evaporating-dish',
     category: 'heating',
-    imagePath: '/equipment/evaporating-dish.jpg',
+    imagePath: './evaporating-dish.jpg',
     en: {
       name: 'Evaporating Dish',
       shortRole: 'Solvent Evaporation & Crystallization',
@@ -256,7 +256,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'mortar-pestle',
     category: 'heating',
-    imagePath: '/equipment/mortar-pestle.jpg',
+    imagePath: './mortar-pestle.jpg',
     en: {
       name: 'Mortar & Pestle',
       shortRole: 'Grinding Solid Reagents',
@@ -277,7 +277,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'analytical-balance',
     category: 'measuring',
-    imagePath: '/equipment/analytical-balance.jpg',
+    imagePath: './analytical-balance.jpg',
     en: {
       name: 'Digital / Analytical Balance',
       shortRole: 'Precision Mass Measurement',
@@ -298,7 +298,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'retort-stand',
     category: 'support',
-    imagePath: '/equipment/retort-stand.jpg',
+    imagePath: './retort-stand.jpg',
     en: {
       name: 'Retort Stand & Clamp',
       shortRole: 'Apparatus Support Frame',
@@ -319,7 +319,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'thermometer',
     category: 'measuring',
-    imagePath: '/equipment/thermometer.jpg',
+    imagePath: './thermometer.jpg',
     en: {
       name: 'Laboratory Thermometer',
       shortRole: 'Temperature Measurement',
@@ -340,7 +340,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'watch-glass',
     category: 'glassware',
-    imagePath: '/equipment/watch-glass.jpg',
+    imagePath: './watch-glass.jpg',
     en: {
       name: 'Watch Glass',
       shortRole: 'Weighing Surface & Beaker Cover',
@@ -361,7 +361,7 @@ export const CHEMISTRY_EQUIPMENT: EquipmentItem[] = [
   {
     id: 'safety-goggles',
     category: 'support',
-    imagePath: '/equipment/safety-goggles.jpg',
+    imagePath: './safety-goggles.jpg',
     en: {
       name: 'Chemical Safety Goggles',
       shortRole: 'Mandatory Eye Protection',
