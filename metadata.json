@@ -1,0 +1,6 @@
+{
+  "name": "Benchwork — Virtual Science Lab",
+  "description": "Interactive chemistry, biology, and physics laboratory simulations with built-in data recording, graphing, and lab notebooks for secondary and high school students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
